@@ -4,29 +4,30 @@ import adaptaiImg from "../assets/imgs/projeto-adaptai.png";
 import coffeConnectImg from "../assets/imgs/projeto-coffeeconnect.png";
 import nasaLogoImg from "../assets/imgs/logo_nasa.png";
 import dataImg from "../assets/imgs/dados_imagem.png";
-import syndLogoImg from "../assets/imgs/logo-synd.png";
+import syndCoverImg from "../assets/imgs/synd-cover.webp";
 
 export const Projects = () => {
   const projects = [
     {
-      title: "SYND — Desafio Next (1º lugar)",
-      desc: "Conversational intelligence tool for sales teams, built for the Desafio Next (FIAP × TOTVS), a 9-month challenge where teams solve a real problem proposed by a partner company. Our group, SYND, won 1st place. The tool turns meeting transcripts into structured commercial data, with confidence scoring and human validation.",
+      title: "SYND — Desafio Next (1st place)",
+      desc: "Conversational intelligence platform that turns sales meetings into structured, actionable data for salespeople and managers. Built by our group, SYND, for the Desafio Next (FIAP × TOTVS), a 9-month challenge based on a real problem proposed by TOTVS, where we won 1st place in October 2026.",
       tech: [
         "Python",
         "Google ADK",
         "Gemini",
-        "Java",
         "Google Cloud Run",
+        "Java",
         "React",
       ],
-      img: syndLogoImg,
-      contain: true,
-      link: null,
+      img: syndCoverImg,
+      link: "https://www.linkedin.com/feed/update/urn:li:activity:7520158764704960512/",
+      linkLabel: "View LinkedIn post",
       details: [
         "Selected among the top 20 groups, then among the 6 groups taken to the Next fair, where the project was evaluated by professors, evaluators and people from the partner company.",
-        "Built AI agents with Google ADK and Gemini, deployed on Google Cloud Run.",
-        "Integrated the agents with a Java backend that triggers the processing of new meetings.",
-        "Confidence scoring routes uncertain outputs to human validation instead of treating them as facts.",
+        "Multi-agent architecture with Google ADK and Gemini, deployed on Google Cloud Run: a pipeline of agents for transcription, insight extraction, customer engagement analysis and salesperson performance evaluation.",
+        "Every insight gets a confidence score from 0 to 100; below 70, it only counts after the salesperson validates it.",
+        "Lya, a conversational assistant, answers questions about clients and meetings, and a negotiation simulation lets salespeople practice with an AI-played client.",
+        "Java/Spring backend with Firestore and a React frontend.",
         "Private repository, available on request.",
       ],
     },
@@ -203,7 +204,7 @@ export const Projects = () => {
                   rel="noopener noreferrer"
                   className="text-purple-400 hover:text-purple-300 transition-colors flex items-center gap-1"
                 >
-                  View Project →
+                  {proj.linkLabel ?? "View Project"} →
                 </a>
               )}
             </div>
