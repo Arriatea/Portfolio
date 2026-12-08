@@ -5,6 +5,7 @@ import coffeConnectImg from "../assets/imgs/projeto-coffeeconnect.png";
 import nasaLogoImg from "../assets/imgs/logo_nasa.png";
 import dataImg from "../assets/imgs/dados_imagem.png";
 import syndCoverImg from "../assets/imgs/synd-cover.webp";
+import gotaAGotaCoverImg from "../assets/imgs/gota-a-gota-cover.webp";
 
 export const Projects = () => {
   const projects = [
@@ -29,6 +30,29 @@ export const Projects = () => {
         "Lya, a conversational assistant, answers questions about clients and meetings, and a negotiation simulation lets salespeople practice with an AI-played client.",
         "Java/Spring backend with Firestore and a React frontend.",
         "Private repository, available on request.",
+      ],
+    },
+    {
+      title: "Gota a Gota — Global Solution",
+      desc: "FIAP Global Solution (CitizenTech) project for rural communities in the semi-arid region of Rio Grande do Norte, Brazil, that received a well. It takes care of what comes after the well, so water turns into food and income: the app shows whether the water is safe and how long it will last, guides the vegetable garden, teaches how to plant and sell, calculates a minimum selling price and connects families to buyers.",
+      tech: [
+        "React",
+        "FastAPI",
+        "Python",
+        "Google ADK",
+        "Gemini",
+        "ESP32",
+        "Wokwi",
+      ],
+      img: gotaAGotaCoverImg,
+      link: "https://github.com/Arriatea/GS-CitzenTech",
+      details: [
+        "ESP32 simulated on Wokwi measures the water tank level, sunlight and soil moisture, controls the solar pump and sends readings to the API over Wi-Fi.",
+        "FastAPI backend calculates the water status, including days of drinking water left, and the minimum selling price from production cost, local merchants' prices and Ceasa/RN wholesale prices.",
+        "Gotinha, a voice assistant built with Google ADK and Gemini, answers questions about water, the garden, prices and buyers, using the API as its tools.",
+        "Mobile-first React app designed for people with low literacy: audio description on every screen, voice interaction and offline support.",
+        "NGO dashboard to monitor each community's water tank, solar pump, water quality and garden cameras.",
+        "Front end deployed on Vercel and API on Render; except for the Ceasa/RN prices, the data is simulated.",
       ],
     },
     {
